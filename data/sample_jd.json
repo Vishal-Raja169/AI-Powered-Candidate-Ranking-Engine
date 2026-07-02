@@ -1,0 +1,364 @@
+{
+  "job_descriptions": [
+
+    {
+      "jd_id": "JD001",
+      "title": "Senior Data Engineer",
+      "company": "Redrob Technologies",
+      "domain": "FinTech",
+      "seniority": "Senior",
+      "location": "Remote",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-01",
+      "deadline": "2026-06-30",
+      "min_experience_years": 4,
+      "max_experience_years": 8,
+      "education": "Bachelor's",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Apache Spark",
+        "AWS",
+        "Data Pipelines"
+      ],
+      "nice_to_have": [
+        "Kafka",
+        "Airflow",
+        "dbt",
+        "Terraform",
+        "PostgreSQL"
+      ],
+      "certifications_preferred": [
+        "AWS Certified Data Analytics",
+        "Databricks Certified Associate Developer"
+      ],
+      "responsibilities": [
+        "Design, build, and maintain scalable data pipelines using Apache Spark and AWS Glue",
+        "Collaborate with data scientists and analysts to deliver production-ready data products",
+        "Optimize SQL queries and manage large-scale PostgreSQL and Redshift databases",
+        "Implement CI/CD practices for data engineering workflows using Airflow and dbt",
+        "Ensure data quality, lineage, and governance across all pipelines",
+        "Mentor junior data engineers and conduct code reviews"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science, Engineering, or related field",
+        "4+ years of hands-on experience in data engineering",
+        "Strong proficiency in Python and SQL",
+        "Experience with distributed computing frameworks (Apache Spark, Flink)",
+        "Solid understanding of AWS services: S3, Glue, EMR, Lambda, Redshift",
+        "Familiarity with data modeling (star schema, snowflake schema)"
+      ],
+      "salary_range": {
+        "min": 1200000,
+        "max": 2000000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 12,
+      "reporting_to": "Head of Data Engineering",
+      "tags": ["data-engineering", "fintech", "aws", "spark", "remote"],
+      "status": "active"
+    },
+
+    {
+      "jd_id": "JD002",
+      "title": "Machine Learning Engineer",
+      "company": "Redrob Technologies",
+      "domain": "HealthTech",
+      "seniority": "Mid",
+      "location": "Hybrid",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-05",
+      "deadline": "2026-07-05",
+      "min_experience_years": 2,
+      "max_experience_years": 5,
+      "education": "Master's",
+      "required_skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Machine Learning",
+        "NLP"
+      ],
+      "nice_to_have": [
+        "Hugging Face",
+        "MLflow",
+        "Docker",
+        "Kubernetes",
+        "FastAPI"
+      ],
+      "certifications_preferred": [
+        "TensorFlow Developer Certificate",
+        "Google Professional ML Engineer"
+      ],
+      "responsibilities": [
+        "Develop and deploy machine learning models for clinical decision support",
+        "Build NLP pipelines for medical document classification and entity extraction",
+        "Monitor and maintain ML models in production using MLflow",
+        "Collaborate with healthcare domain experts to define model requirements",
+        "Write clean, well-tested Python code following software engineering best practices",
+        "Present findings and model performance metrics to stakeholders"
+      ],
+      "qualifications": [
+        "Master's degree in Computer Science, Data Science, or related field",
+        "2+ years of experience building and deploying ML models",
+        "Strong knowledge of TensorFlow or PyTorch",
+        "Experience with NLP techniques: tokenization, embeddings, transformers",
+        "Familiarity with Docker and containerized ML workflows",
+        "Understanding of model evaluation metrics (F1, AUC-ROC, NDCG)"
+      ],
+      "salary_range": {
+        "min": 900000,
+        "max": 1500000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 8,
+      "reporting_to": "Lead ML Scientist",
+      "tags": ["machine-learning", "nlp", "healthtech", "pytorch", "hybrid"],
+      "status": "active"
+    },
+
+    {
+      "jd_id": "JD003",
+      "title": "Backend Engineer (Python / FastAPI)",
+      "company": "Redrob Technologies",
+      "domain": "SaaS",
+      "seniority": "Mid",
+      "location": "Remote",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-08",
+      "deadline": "2026-07-08",
+      "min_experience_years": 2,
+      "max_experience_years": 5,
+      "education": "Bachelor's",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
+      "nice_to_have": [
+        "Kubernetes",
+        "Celery",
+        "AWS",
+        "GraphQL",
+        "MongoDB"
+      ],
+      "certifications_preferred": [],
+      "responsibilities": [
+        "Build RESTful APIs and microservices using FastAPI and Python",
+        "Design and optimize PostgreSQL database schemas and queries",
+        "Implement caching strategies using Redis for high-performance APIs",
+        "Write unit and integration tests achieving 85%+ coverage",
+        "Containerize services using Docker and deploy on AWS ECS",
+        "Participate in on-call rotations and handle production incidents"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science or equivalent practical experience",
+        "2+ years of backend development experience with Python",
+        "Proficiency with FastAPI or Flask/Django",
+        "Strong understanding of relational databases and SQL",
+        "Experience with Redis caching and Celery task queues",
+        "Familiarity with Docker and CI/CD pipelines"
+      ],
+      "salary_range": {
+        "min": 800000,
+        "max": 1400000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 6,
+      "reporting_to": "Engineering Manager",
+      "tags": ["backend", "python", "fastapi", "saas", "remote"],
+      "status": "active"
+    },
+
+    {
+      "jd_id": "JD004",
+      "title": "Lead Data Scientist",
+      "company": "Redrob Technologies",
+      "domain": "FinTech",
+      "seniority": "Lead",
+      "location": "On-site",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-10",
+      "deadline": "2026-07-10",
+      "min_experience_years": 6,
+      "max_experience_years": 12,
+      "education": "PhD",
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Statistical Modeling",
+        "Deep Learning"
+      ],
+      "nice_to_have": [
+        "Scala",
+        "Apache Spark",
+        "AWS SageMaker",
+        "Tableau",
+        "R"
+      ],
+      "certifications_preferred": [
+        "AWS Certified ML Specialty",
+        "Coursera Deep Learning Specialization"
+      ],
+      "responsibilities": [
+        "Lead a team of 5 data scientists delivering credit risk and fraud detection models",
+        "Define the ML strategy and roadmap for the FinTech product suite",
+        "Build and productionize advanced statistical and deep learning models",
+        "Establish model governance, monitoring, and explainability standards",
+        "Partner with C-suite to translate business problems into analytical frameworks",
+        "Recruit, mentor, and grow the data science team"
+      ],
+      "qualifications": [
+        "PhD in Statistics, Mathematics, Computer Science, or related quantitative field",
+        "6+ years of industry experience in applied data science or ML",
+        "Expert-level Python and experience with ML frameworks (sklearn, XGBoost, LightGBM)",
+        "Deep understanding of statistical modeling, hypothesis testing, and experimentation",
+        "Track record of shipping ML models to production at scale",
+        "Strong communication skills — ability to present to non-technical stakeholders"
+      ],
+      "salary_range": {
+        "min": 2000000,
+        "max": 3500000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 5,
+      "reporting_to": "Chief Data Officer",
+      "tags": ["data-science", "lead", "fintech", "deep-learning", "on-site"],
+      "status": "active"
+    },
+
+    {
+      "jd_id": "JD005",
+      "title": "Junior Python Developer",
+      "company": "Redrob Technologies",
+      "domain": "E-Commerce",
+      "seniority": "Junior",
+      "location": "Hybrid",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-12",
+      "deadline": "2026-07-12",
+      "min_experience_years": 0,
+      "max_experience_years": 2,
+      "education": "Bachelor's",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "REST APIs",
+        "Git",
+        "Linux"
+      ],
+      "nice_to_have": [
+        "Django",
+        "Flask",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "certifications_preferred": [],
+      "responsibilities": [
+        "Write clean, readable Python code for backend services and scripts",
+        "Develop and maintain REST APIs for the e-commerce platform",
+        "Write and maintain SQL queries for PostgreSQL databases",
+        "Fix bugs, write unit tests, and contribute to code reviews",
+        "Collaborate with senior engineers in sprint ceremonies",
+        "Document code and API endpoints clearly"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science or Information Technology",
+        "0-2 years of Python development experience (internships count)",
+        "Basic understanding of SQL and relational databases",
+        "Familiarity with REST APIs and HTTP fundamentals",
+        "Knowledge of Git version control",
+        "Eagerness to learn and grow in a fast-paced startup environment"
+      ],
+      "salary_range": {
+        "min": 400000,
+        "max": 700000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 10,
+      "reporting_to": "Senior Backend Engineer",
+      "tags": ["junior", "python", "ecommerce", "backend", "hybrid"],
+      "status": "active"
+    },
+
+    {
+      "jd_id": "JD006",
+      "title": "DevOps / MLOps Engineer",
+      "company": "Redrob Technologies",
+      "domain": "SaaS",
+      "seniority": "Senior",
+      "location": "Remote",
+      "employment_type": "Full-Time",
+      "posted_date": "2026-06-15",
+      "deadline": "2026-07-15",
+      "min_experience_years": 4,
+      "max_experience_years": 8,
+      "education": "Bachelor's",
+      "required_skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Terraform",
+        "CI/CD"
+      ],
+      "nice_to_have": [
+        "MLflow",
+        "Airflow",
+        "Python",
+        "Prometheus",
+        "Grafana"
+      ],
+      "certifications_preferred": [
+        "AWS Certified DevOps Engineer",
+        "Certified Kubernetes Administrator (CKA)"
+      ],
+      "responsibilities": [
+        "Design and maintain CI/CD pipelines for ML model deployment using GitHub Actions",
+        "Manage Kubernetes clusters on AWS EKS for scalable model serving",
+        "Provision infrastructure using Terraform with IaC best practices",
+        "Set up monitoring and alerting with Prometheus and Grafana",
+        "Implement MLOps workflows: model versioning, A/B testing, rollback strategies",
+        "Collaborate with ML engineers to automate model training and deployment"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science or related field",
+        "4+ years of DevOps or platform engineering experience",
+        "Strong experience with Docker, Kubernetes, and AWS",
+        "Proficiency with Terraform or CloudFormation for IaC",
+        "Experience setting up CI/CD pipelines (GitHub Actions, Jenkins, GitLab CI)",
+        "Bonus: experience with ML model deployment and serving (TorchServe, BentoML)"
+      ],
+      "salary_range": {
+        "min": 1400000,
+        "max": 2200000,
+        "currency": "INR",
+        "period": "annual"
+      },
+      "team_size": 4,
+      "reporting_to": "VP of Engineering",
+      "tags": ["devops", "mlops", "kubernetes", "aws", "remote"],
+      "status": "active"
+    }
+
+  ],
+
+  "metadata": {
+    "version":       "1.0.0",
+    "created_by":    "Black Panthers — HireIQ",
+    "created_date":  "2026-06-23",
+    "total_jds":     6,
+    "domains":       ["FinTech", "HealthTech", "SaaS", "E-Commerce"],
+    "seniority_levels": ["Junior", "Mid", "Senior", "Lead"],
+    "locations":     ["Remote", "Hybrid", "On-site"],
+    "schema_version": "hireiq-jd-v1"
+  }
+}
